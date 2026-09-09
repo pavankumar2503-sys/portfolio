@@ -102,7 +102,7 @@ export const SKILL_CATEGORIES: SkillCategory[] = [
   },
   {
     category: "Soft Skills",
-    skills: ["Analytical Thinking", "Problem Solving", "Team Collaboration", "Communication", "Adaptability", "Continuous Learning"]
+    skills: ["Analytical Thinking", "Problem Solving", "Team Collaboration", "Communication", "Continuous Learning"]
   }
 ];
 
